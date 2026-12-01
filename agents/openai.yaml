@@ -1,0 +1,4 @@
+interface:
+  display_name: "岗位简历定制"
+  short_description: "结合公司招聘要求与候选人真实经历，制作带本人头像的一页多语言可选投递简历"
+  default_prompt: "使用 $tailor-resume 分析目标岗位与工作文件夹中的材料，按我选择的语言制作一页 A4 简历。"
